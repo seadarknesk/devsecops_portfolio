@@ -1,5 +1,6 @@
 from flask import Flask, render_template, jsonify, request
 import re, os, random
+from time import time
 
 from .extensions import limiter
 from .modules.proxies import proxies_bp
